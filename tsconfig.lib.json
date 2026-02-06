@@ -1,0 +1,14 @@
+{
+  "extends": "./tsconfig.app.json",
+  "include": [
+    "src/components/**/*.vue",
+    "src/components/**/*.ts",
+    "src/index.ts",
+    "src/worker/**/*.ts",
+    "src/vite-env.d.ts"
+  ],
+  "exclude": [
+    "src/App.vue",
+    "src/main.ts"
+  ]
+}
