@@ -25,12 +25,12 @@
 
 <script setup lang="ts">
 import Upload from "./components/Upload.vue";
-const uploadUrl = "http://192.168.31.16:1148/file";
+const uploadUrl = "http://192.168.31.235:1148/file";
 const checkUrl = "/check";
 const uploadActionUrl = "/upload";
 const mergeUrl = "/merge";
 const cancelUrl = "/cancel";
-const sseUrl = "http://192.168.31.16:1148/file/uploadEvents";
+const sseUrl = "http://192.168.31.235:1148/file/uploadEvents";
 const headers = {
   Authorization: "Bearer my-secret-token",
 };
